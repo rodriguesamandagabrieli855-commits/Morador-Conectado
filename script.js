@@ -161,7 +161,7 @@ loginForm.addEventListener("submit", function(event) {
 let groups = [
     {
         name: "Grupo geral",
-        description: "Conversa com todos os moradores",
+        description: "Conversa com todos da comunidade",
         members: ["Administrador"]
     },
     {
@@ -170,13 +170,13 @@ let groups = [
         members: ["Administrador"]
     },
     {
-        name: "Bloco A",
-        description: "Moradores do bloco A",
+        name: "Grupo local",
+        description: "Conversa dos integrantes do grupo",
         members: ["Administrador"]
     },
     {
-        name: "Bloco B",
-        description: "Moradores do bloco B",
+        name: "Grupo de convivência",
+        description: "Conversa dos integrantes do grupo",
         members: ["Administrador"]
     }
 ];
@@ -318,7 +318,7 @@ function renderMyGroups() {
         title.textContent = "👥 " + group.name;
 
         const description = document.createElement("p");
-        description.textContent = group.description || "Grupo do condomínio.";
+        description.textContent = group.description || "Grupo do comunidade.";
 
         const count = document.createElement("small");
         count.textContent = group.members.length + " integrante(s)";
